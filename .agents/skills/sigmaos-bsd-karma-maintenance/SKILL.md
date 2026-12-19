@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bsd-karma-maintenance
-description: Maintain SigmaOS-bsd-karma (system): SigmaOS BSD Karma - Community-driven BSD with package reputation scoring
+description: "Maintain SigmaOS-bsd-karma (system): SigmaOS BSD Karma - Community-driven BSD with package reputation scoring"
 ---
 
 # SigmaOS-bsd-karma Maintenance & Parity Skill
