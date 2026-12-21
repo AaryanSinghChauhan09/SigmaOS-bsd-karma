@@ -4,7 +4,7 @@ SigmaOS BSD Karma - Community-driven BSD with package reputation scoring
 
 ## Overview
 
-`SigmaOS-bsd-karma` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-bsd-karma` — SigmaOS BSD Karma - Community-driven BSD with package reputation scoring. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
