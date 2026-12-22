@@ -3,7 +3,7 @@ name = "sigmaos_bsd_karma"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS bsd-karma component"
+description = "SigmaOS BSD Karma - Community-driven BSD with package reputation scoring"
 
 [lib]
 name = "sigmaos_bsd_karma"
