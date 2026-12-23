@@ -3,6 +3,7 @@ name = "sigmaos_bsd_karma"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-karma"
 description = "SigmaOS BSD Karma - Community-driven BSD with package reputation scoring"
 
 [lib]
