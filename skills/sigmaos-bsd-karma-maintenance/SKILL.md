@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-bsd-karma` code, tests, manifests, or
 |-------|-------|
 | **Name** | `SigmaOS-bsd-karma` |
 | **Kebab** | `bsd-karma` |
-| **Description** | SigmaOS BSD Karma - Community-driven BSD with package reputation scoring |
+| **Description** | BSD Karma - Community-driven BSD with package reputation scoring |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

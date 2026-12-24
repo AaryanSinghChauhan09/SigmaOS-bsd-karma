@@ -1,6 +1,6 @@
 # SigmaOS-bsd-karma Component Wiki
 
-SigmaOS BSD Karma - Community-driven BSD with package reputation scoring
+BSD Karma - Community-driven BSD with package reputation scoring
 
 ## Component contract
 

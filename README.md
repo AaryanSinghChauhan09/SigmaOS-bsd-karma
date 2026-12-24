@@ -1,6 +1,6 @@
 # SigmaOS-bsd-karma
 
-- **Description:** SigmaOS BSD Karma - Community-driven BSD with package reputation scoring
+- **Description:** BSD Karma - Community-driven BSD with package reputation scoring
 - **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 1 source file(s), ~128 non-empty LOC
 - **Tests:** inline/unit tests detected
